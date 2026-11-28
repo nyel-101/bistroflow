@@ -1,0 +1,4 @@
+﻿node_modules/
+bistroflow-backend/node_modules/
+.env
+dist/
