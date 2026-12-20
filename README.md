@@ -5,6 +5,7 @@ A project repository for bistroflow.
 ## Project Structure
 
 - `.gitignore`
+- `README.md`
 - `bistroflow-backend/`
 - `index.html`
 - `package-lock.json`
